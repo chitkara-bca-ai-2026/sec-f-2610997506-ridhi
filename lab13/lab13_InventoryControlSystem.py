@@ -1,12 +1,12 @@
-# Header Banner
+
 print("========================================")
 print("        INVENTORY CONTROL SYSTEM")
 print("========================================")
 
-# Initialize an inventory list with at least 4 products
+
 inventory = ["Notebook", "Pen", "Eraser", "Ruler"]
 
-# Main menu loop
+
 while True:
     print("\nSelect an operation:")
     print(" 1. View Inventory")
