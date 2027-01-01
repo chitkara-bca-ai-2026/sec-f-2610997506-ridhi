@@ -1,9 +1,9 @@
-# Header Banner
+
 print("========================================")
 print("     LIBRARY BOOK & CATEGORY MANAGER")
 print("========================================")
 
-# 1. Initial Data Setup
+
 books = [
     ("Python Crash Course", "Eric Matthes", "2019", "Programming"),
     ("Automate the Boring Stuff", "Al Sweigart", "2020", "Programming"),
@@ -11,13 +11,13 @@ books = [
     ("Clean Code", "Robert C. Martin", "2008", "Software Engineering")
 ]
 
-# Extract initial unique categories into a set
+
 library_categories = {book[3] for book in books}
 
-# Initialize student wishlist set
+
 student_wishlist = {"AI", "Cloud Computing", "Robotics", "Cybersecurity"}
 
-# 2. Interactive Loop
+
 while True:
     print("\nSelect an operation:")
     print("1. View Cataloged Books")
@@ -64,6 +64,8 @@ while True:
         if requested_cat:
             student_wishlist.add(requested_cat)
             print(f'[SUCCESS] "{requested_cat}" added to student wishlist.')
+        else:
+            print("[ERROR] Category cannot be empty!")
             
     elif choice == '5':
         print("\n=================== CATEGORY GAP ANALYSIS ===================")
@@ -71,7 +73,7 @@ while True:
         print(f"Student Wishlist (Set): {sorted(list(student_wishlist))}")
         print("-------------------------------------------------------------")
         
-        # Set Operations
+        
         already_in_stock = sorted(list(student_wishlist & library_categories))
         purchase_needed = sorted(list(student_wishlist - library_categories))
         combined_coverage = sorted(list(student_wishlist | library_categories))
