@@ -24,8 +24,12 @@ while True:
             
     elif choice == '2':
         item_to_add = input("Enter item name to add: ").strip()
-        inventory.append(item_to_add)
-        print(f'[SUCCESS] "{item_to_add}" added to inventory.')
+
+        if item_to_add:
+             inventory.append(item_to_add)
+             print(f'[SUCCESS] "{item_to_add}" added to inventory.') 
+        else:
+            print("[ERROR] Item name cannot be empty!")
         
     elif choice == '3':
         item_to_remove = input("Enter item name to remove: ").strip()
