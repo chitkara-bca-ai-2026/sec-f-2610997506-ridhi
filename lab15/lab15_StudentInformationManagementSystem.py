@@ -1,9 +1,9 @@
-# Header Banner
+
 print("========================================")
 print("  STUDENT INFORMATION MANAGEMENT SYSTEM")
 print("========================================")
 
-# 1. Initial Data Setup with default students
+
 students = {
     "101": {
         "Name": "Aman",
@@ -25,7 +25,6 @@ students = {
     }
 }
 
-# 2. Interactive Loop
 while True:
     print("\nSelect an operation:")
     print("1. View All Students")
@@ -46,7 +45,7 @@ while True:
             print(f" | Sem: {info['Semester']} | Marks: {info['Marks']}")
         print(f"Total Enrolled Students: {len(students)}")
         
-    # Choice 2: Search Student by Roll Number
+    
     elif choice == '2':
         roll = input("Enter Roll Number to search: ").strip()
         student = students.get(roll)
@@ -59,7 +58,7 @@ while True:
         else:
             print(f"\n[ERROR] No record found for Roll No {roll}!")
             
-    # Choice 3: Register New Student
+    
     elif choice == '3':
         print("\n--- Register New Student ---")
         roll = input("Enter Roll Number: ").strip()
